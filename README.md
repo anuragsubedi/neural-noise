@@ -308,3 +308,7 @@ python3 m1_app/app.py
 | ------------------------------------------------------------------- | -------------------------------------------------------------- | ------------ |
 | MLX DiT stream error on first call (`There is no Stream(gpu, 0)`) | ~10s extra latency, PyTorch fallback succeeds                  | Non-blocking |
 | `pytorch_wavelets` DCW correction falls back to no-op             | Cosmetic warning only                                          | Non-blocking |
+
+## Milestone 3 — research roadmap
+
+See [M3_SPEC.md](M3_SPEC.md) for the agent-agnostic specification for structurally controllable neural music generation. M1 and M2 remain historical baselines; M3 is a discovery-first research milestone, not yet implemented. The independent Collapse Engine project may consume its optional versioned audio/event exports.
